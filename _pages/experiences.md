@@ -21,7 +21,9 @@ nav_order: 2
         <p>Location: <strong>Marietta, Georgia, United States</strong></p>
         <p><b>Responsibilities:</b></p>
         <ul>
-            <li>Currently conducting research on Multi Robot Communication and Colloboration. Morever, working on several lab projects.</li>
+            <li>Developing deep learning and computer vision systems for Unmanned Aerial Systems (UAS) using thermal and RGB imagery, covering search and rescue, foreign object debris detection, vehicle and pedestrian detection, and post-hurricane damage assessment.</li>
+            <li>Conducting research on multi-robot communication and collaboration, and on voice control of UAS with fine-tuned small language models.</li>
+            <li>Mentoring undergraduate researchers. This work has led to papers at AIAA AVIATION 2026, ASEE 2026, DSI 2026, and in MDPI <i>Drones</i> and <i>IJARS</i>.</li>
         </ul>
     </div>
 </div>

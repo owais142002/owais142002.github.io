@@ -1,9 +1,31 @@
-"AJP":
-  url: https://aapt.scitation.org/journal/ajp
-  color: "#00369f"
+"AIAA":
+  url: https://www.aiaa.org/aviation
+  color: "#003a70"
 
-"PhysRev":
-  url: https://journals.aps.org/
+"Drones":
+  url: https://www.mdpi.com/journal/drones
+  color: "#4f5671"
 
-"Vision":
-  color: "#009f36"
+"IJARS":
+  url: https://journals.sagepub.com/home/arx
+  color: "#8a1538"
+
+"ASEE":
+  url: https://www.asee.org/
+  color: "#1b5e20"
+
+"DSI":
+  url: https://decisionsciences.org/
+  color: "#6a1b9a"
+
+"ASI":
+  url: https://digitalcommons.kennesaw.edu/asi/
+  color: "#b8860b"
+
+"SSRN":
+  url: https://www.ssrn.com/
+  color: "#455a64"
+
+"arXiv":
+  url: https://arxiv.org/
+  color: "#b31b1b"

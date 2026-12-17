@@ -2,19 +2,146 @@
 ---
 @string{rg = {Arxiv,}}
 
-@article{ahmed2024grasping,
-  title={An Integrated Approach to Robotic Object Grasping and Manipulation},
-  author={Owais Ahmed and M Huzaifa and M Areeb and Hamza Ali Khan},
-  abstract={Developing a system that can determine the precise position and orientation (6D pose) of objects and perform autonomous grasping not only enhances warehouse operations but also advances the field of robotics. This project represents an integration of advanced technologies, including computer vision, machine learning, and robotics. By using two monocular cameras to determine the 6D poses of objects and training a machine learning model to predict optimal grasping strategies, the goal is to create a flexible system capable of handling a wide range of objects.},
-  year={2024},
+@inproceedings{ahmed2026skinmilling,
+  title={Comparative Analysis of Chemical and Mechanical Skin Milling Processes for Aerospace Manufacturing},
+  author={Owais Ahmed and Joseph P. Stanziano and Cole Taylor and Presleigh Porter and Riley S. Womack and Sung Yong Lee and Jae Shin Lee and Chan Young Kim and Yong Hoon Kim and Jung Ho Lee and Cheol Hoon Sung and Dong Yoon Lee and Adeel Khalid},
+  booktitle={2026 Annual Meeting of the Decision Sciences Institute},
+  pages={527--538},
+  year={2026},
   month={November},
-  eprint={2411.13205},
-  archivePrefix={arXiv},
-  primaryClass={cs.RO},
-  url={https://arxiv.org/abs/2411.13205},
-  html={https://arxiv.org/html/2411.13205v3},
-  pdf={https://arxiv.org/pdf/2411.13205},
-  preview={arxiv.jpg},
+  abbr={DSI},
+  bibtex_show={true}
+}
+
+@inproceedings{ahmed2026vehicle,
+  title={Real-Time Vehicle Detection and Enumeration Using Unmanned Aerial Systems},
+  author={Owais Ahmed and Ethan Debeb and Adeel Khalid},
+  abstract={Unmanned Aerial Systems (UAS) equipped with high-resolution cameras have become powerful tools for large-scale traffic monitoring, infrastructure assessment, and urban planning. This research presents a real-time vehicle detection and counting framework that integrates the state-of-the-art YOLOv12 object detection model with aerial imagery acquired from a UAS platform. The system is designed to detect and enumerate vehicles across varying altitudes, lighting conditions, and scene complexities. The YOLOv12 model was trained and fine-tuned using the VisDrone dataset, which contains diverse aerial scenes and small-scale object annotations, enabling the model to adapt to dense and dynamic urban environments. Experimental testing demonstrated high detection accuracy and frame-rate performance suitable for real-time applications. The proposed framework provides a robust and efficient solution for automated traffic analytics, contributing toward smarter aerial surveillance and transportation management systems.},
+  booktitle={AIAA AVIATION 2026 Forum},
+  pages={4753},
+  year={2026},
+  month={June},
+  publisher={American Institute of Aeronautics and Astronautics},
+  doi={10.2514/6.2026-4753},
+  html={https://arc.aiaa.org/doi/10.2514/6.2026-4753},
+  pdf={AIAA2026_Vehicle_Detection_Enumeration_UAS.pdf},
+  additional_info={. PDF is the author's LaTeX manuscript; the published version is on AIAA ARC},
+  preview={AIAA2026_Vehicle_Detection_Enumeration_UAS.jpg},
+  abbr={AIAA},
+  bibtex_show={true}
+}
+
+@inproceedings{ahmed2026thermalcondition,
+  title={Autonomous Thermal-Vision Human Condition Detection Using Unmanned Aerial Systems},
+  author={Owais Ahmed and Joseph Stanziano and Adeel Khalid},
+  abstract={This work presents a two-stage thermal human-condition detection framework for Unmanned Aerial Systems (UASs) using the Skydio X10 UAS. YOLOv12n is a lightweight deep-learning model with attention-centric design principles and optimized inference pathways for thermal imagery tasks, including head localization and condition estimation. The resulting system provides a privacy-preserving, interpretable, and efficient framework for real-time search-and-rescue and safety-monitoring missions using aerial thermal imagery. The framework operates in two stages: first, a thermal person-detection module localizes individuals in the scene; second, a pose-based condition-estimation module analyzes the detected person to infer their physical state. The proposed system demonstrates that lightweight deep learning models, when paired with robust pose analysis, can deliver dependable and real-time human condition assessment from streaming thermal imagery in realistic outdoor environments, supporting critical missions in search and rescue, emergency response, and safety monitoring.},
+  booktitle={AIAA AVIATION 2026 Forum},
+  pages={4752},
+  year={2026},
+  month={June},
+  publisher={American Institute of Aeronautics and Astronautics},
+  doi={10.2514/6.2026-4752},
+  html={https://arc.aiaa.org/doi/10.2514/6.2026-4752},
+  pdf={AIAA2026_Thermal_Vision_Human_Condition_Detection_UAS.pdf},
+  additional_info={. PDF is the author's LaTeX manuscript; the published version is on AIAA ARC},
+  preview={AIAA2026_Thermal_Vision_Human_Condition_Detection_UAS.jpg},
+  abbr={AIAA},
+  bibtex_show={true},
+  selected={true}
+}
+
+@inproceedings{ahmed2026headtempaiaa,
+  title={Thermal Human Head Temperature Estimation Using Unmanned Aerial Systems for Search and Rescue Operations},
+  author={Owais Ahmed and Justin Guye and Adeel Khalid},
+  abstract={This paper presents a vision-based framework for detecting humans and estimating head temperature from aerial thermal imagery acquired by Unmanned Aerial Systems (UAS). A comparative evaluation of recent object detection architectures was conducted to identify the most stable and accurate model for thermal human detection under varying flight altitudes. The selected framework integrates segmentation and pose-based localization to extract head regions and compute per-pixel temperature values from radiometric data. The results demonstrate that the proposed approach achieves reliable human localization and accurate thermal estimation from aerial views, enabling efficient, non-contact condition assessment for search and rescue operations.},
+  booktitle={AIAA AVIATION 2026 Forum},
+  pages={4785},
+  year={2026},
+  month={June},
+  publisher={American Institute of Aeronautics and Astronautics},
+  doi={10.2514/6.2026-4785},
+  html={https://arc.aiaa.org/doi/10.2514/6.2026-4785},
+  pdf={AIAA2026_Thermal_Head_Temperature_Estimation_UAS_SAR.pdf},
+  additional_info={. PDF is the author's LaTeX manuscript; the published version is on AIAA ARC},
+  preview={AIAA2026_Thermal_Head_Temperature_Estimation_UAS_SAR.jpg},
+  abbr={AIAA},
+  bibtex_show={true}
+}
+
+@inproceedings{caldwell2026fod,
+  title={Foreign Object Debris Detection in UAS-Based Thermal and RGB Imagery Using Deep Learning},
+  author={Caleb S. Caldwell and Owais Ahmed and Adeel Khalid},
+  abstract={Foreign Object Debris (FOD) poses critical risks to aircraft during takeoff and landing, resulting in billions of dollars in losses annually due to infrastructure damage and flight delays. Advancements in automated inspection technologies have enabled the use of Unmanned Aerial Systems (UAS) combined with Artificial Intelligence (AI) for rapid FOD identification. While prior research has extensively evaluated optical sensors such as RGB imaging and radar, limited work has investigated the potential of thermal imaging for improved FOD visibility under challenging environmental conditions. This study explores the effectiveness of thermal imagery paired with You Only Look Once (YOLO) object detection for identifying debris on runway-like surfaces. Initial findings indicate that thermal imaging improves the detectability of low-contrast debris and supports robust performance across varying lighting conditions. This research contributes toward scalable autonomous FOD monitoring that enhances operational safety in aviation environments.},
+  booktitle={AIAA AVIATION 2026 Forum},
+  pages={4204},
+  year={2026},
+  month={June},
+  publisher={American Institute of Aeronautics and Astronautics},
+  doi={10.2514/6.2026-4204},
+  html={https://arc.aiaa.org/doi/10.2514/6.2026-4204},
+  pdf={AIAA2026_FOD_Detection_Thermal_RGB_UAS.pdf},
+  additional_info={. PDF is the author's LaTeX manuscript; the published version is on AIAA ARC},
+  preview={AIAA2026_FOD_Detection_Thermal_RGB_UAS.jpg},
+  abbr={AIAA},
+  bibtex_show={true}
+}
+
+@inproceedings{hardy2026hurricane,
+  title={Automated UAS Post Hurricane Damage Assessment Using Deep Learning},
+  author={Brian Hardy and Mahi Karim and Owais Ahmed and {Al Shafian}, Sultan and Shiva Shrestha and Honghui Xu and Da Hu and Adeel Khalid},
+  abstract={Following a natural disaster, many homes have been damaged. Rapid assessment of structural damage to homes is extremely important; however, it takes time to inspect each home and evaluate damage with only volunteers and disaster relief programs. The purpose of this paper is to integrate vision processing into a UAS (Unmanned Aerial System) to assist in the evaluation of damage to homes and help automate the process of damage assessment. The methodology consists of first collecting data from a city in Georgia following Hurricane Helene and annotating the data to train a model on damaged production homes. Each home is labeled Destroyed, Major, Minor, or Affected. This system helps relief programs properly evaluate where repairs need to be made, prioritizing homes that are severely damaged before homes that may have sustained minor damage.},
+  booktitle={AIAA AVIATION 2026 Forum},
+  pages={4205},
+  year={2026},
+  month={June},
+  publisher={American Institute of Aeronautics and Astronautics},
+  doi={10.2514/6.2026-4205},
+  html={https://arc.aiaa.org/doi/10.2514/6.2026-4205},
+  pdf={AIAA2026_Post_Hurricane_Damage_Assessment_UAS.pdf},
+  additional_info={. PDF is the author's LaTeX manuscript; the published version is on AIAA ARC},
+  preview={AIAA2026_Post_Hurricane_Damage_Assessment_UAS.jpg},
+  abbr={AIAA},
+  bibtex_show={true}
+}
+
+@inproceedings{khalid2026studentdriven,
+  title={Student-Driven Machine Learning for UAS Thermal Imaging: An Experiential Learning Framework in Aerospace Engineering},
+  author={Adeel Khalid and Owais Ahmed},
+  booktitle={2026 ASEE Annual Conference \& Exposition},
+  year={2026},
+  month={June},
+  abbr={ASEE},
+  bibtex_show={true}
+}
+
+@inproceedings{khalid2026humancondition,
+  title={Human Condition Monitoring Using Unmanned Aerial System (UAS)},
+  author={Adeel Khalid and Owais Ahmed},
+  booktitle={2026 ASEE Annual Conference \& Exposition},
+  year={2026},
+  month={June},
+  abbr={ASEE},
+  bibtex_show={true}
+}
+
+@article{ahmed2026headtempdrones,
+  title={Comparative Evaluation of Segmentation-Based and Pose-Assisted Head Temperature Estimation from UAS Thermal Imagery Under Controlled Conditions},
+  author={Owais Ahmed and Justin Guye and M. Hassan Tanveer and Adeel Khalid},
+  abstract={This paper presents a vision-based framework for detecting humans and estimating head surface temperature from aerial thermal imagery acquired by Unmanned Aerial Systems (UAS). A comparative evaluation of recent object detection architectures was conducted to identify the most stable and reliable model for thermal human detection under varying flight altitudes. The selected framework integrates two head localization strategies, namely, segmentation-based mask slicing and pose-assisted keypoint localization, to extract head regions and compute per-pixel temperature values from radiometric metadata. The results show that cross-domain inference using pre-trained YOLOv11 models achieves reliable human detection across controlled outdoor environments. Between the two pipelines, the pose-assisted method produced temperature estimates closer to the expected human physiological range (36--38 C), whereas the segmentation-based approach exhibited higher values attributable to mask boundary contamination and solar surface heating. In the absence of ground-truth validation from medical-grade sensors, these findings are characterized as relative comparisons rather than absolute accuracy claims. This study establishes a methodological foundation for future UAS-based thermal assessment systems and identifies critical calibration and validation requirements for field deployment.},
+  journal={Drones},
+  volume={10},
+  number={4},
+  pages={295},
+  year={2026},
+  month={April},
+  publisher={MDPI},
+  doi={10.3390/drones10040295},
+  url={https://www.mdpi.com/2504-446X/10/4/295},
+  html={https://www.mdpi.com/2504-446X/10/4/295},
+  pdf={https://www.mdpi.com/2504-446X/10/4/295/pdf},
+  preview={MDPI.jpg},
+  abbr={Drones},
+  bibtex_show={true},
   selected={true}
 }
 
@@ -34,5 +161,66 @@
   html={https://www.mdpi.com/2504-446X/10/3/225},
   pdf={https://www.mdpi.com/2504-446X/10/3/225/pdf},
   preview={MDPI.jpg},
+  abbr={Drones},
+  bibtex_show={true},
+  selected={true}
+}
+
+@article{ahmed2026pedestrian,
+  title={AI-Assisted Pedestrian Detection and Enumeration from Aerial Perspectives},
+  author={Owais Ahmed and Reese Pieroni and Brian Hardy and Adeel Khalid},
+  abstract={This paper presents a study on pedestrian detection and estimation from UAS imagery using recent YOLO-based object detection models. The objective is to evaluate model performance for identifying humans from aerial perspectives and to develop a customized detector suited for UAS applications. The study demonstrates the potential of combining modern artificial intelligence models with UAS-mounted vision systems for applications such as crowd monitoring, autonomous surveillance, and search-and-rescue operations. Experimental results demonstrated that the model achieved consistent detection accuracy up to 40m altitude, achieving near-perfect pedestrian identification with minimal false positives. The framework demonstrated its robustness for real-time deployment in aerial surveillance, search and rescue operations, and crowd monitoring scenarios.},
+  journal={International Journal of Advanced Robotic Systems},
+  volume={23},
+  number={3},
+  pages={17298806261453409},
+  year={2026},
+  publisher={SAGE Publications},
+  doi={10.1177/17298806261453409},
+  html={https://journals.sagepub.com/doi/10.1177/17298806261453409},
+  abbr={IJARS},
+  bibtex_show={true},
+  selected={true}
+}
+
+@inproceedings{ahmed2026voiceuas,
+  title={Voice-Controlled Unmanned Aerial System Using a Fine-Tuned Small Language Model for Real-Time Command Parsing},
+  author={Owais Ahmed and Joseph Stanziano and Ram Sudharsanan and Raj Kondragunta and Adeel Khalid},
+  abstract={This paper presents the concept and architectural design of a voice-controlled Unmanned Aerial System (UAS) that leverages a fine-tuned Small Language Model (SLM) to convert natural language voice commands into structured MAVLink flight instructions in real time. A custom quadcopter platform has been designed and assembled with a Pixhawk flight controller, and a web-based interface has been developed to integrate browser-based speech recognition with on-device SLM inference. We describe a systematic evaluation methodology for five candidate SLMs spanning encoder-decoder and decoder-only architectures, a custom dataset of 5,450 labeled drone command samples covering 11 operational command types and an unknown rejection class, and a QLoRA-based fine-tuning pipeline targeting the best-performing candidate. A dual-layer rejection architecture is proposed to ensure that non-command inputs are reliably filtered. The complete system is designed to operate entirely on-device without cloud connectivity, aiming to demonstrate the feasibility of deploying fine-tuned SLMs for safety-critical voice interfaces on edge hardware.},
+  booktitle={ASI Conference 2026},
+  year={2026},
+  html={https://digitalcommons.kennesaw.edu/asi/2026/proceedings/2/},
+  pdf={https://digitalcommons.kennesaw.edu/cgi/viewcontent.cgi?article=1003&context=asi},
+  abbr={ASI},
+  bibtex_show={true}
+}
+
+@article{ahmed2026multirobotsurvey,
+  title={A Survey on Multi-Robot Collaboration and Communication: Taxonomy, Challenges, and Future Directions},
+  author={Owais Ahmed and Adeel Khalid and Daniel Byers and M. Hassan Tanveer},
+  abstract={Multi-robot collaboration and communication enable teams of autonomous agents to collectively sense, plan, and act in applications spanning search and rescue, precision agriculture, warehouse logistics, and disaster response. Despite significant algorithmic progress, coordinating large heterogeneous robot teams in bandwidth-constrained, dynamic environments remains challenging. This survey consolidates state-of-the-art advances across communication architectures, task allocation strategies, perception frameworks, and learning paradigms, organized into a taxonomy of task allocation and coordination, communication and mapping frameworks, and learning and control methods. We identify critical open challenges and outline future research directions.},
+  journal={SSRN Preprint},
+  year={2026},
+  html={https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7067272},
+  pdf={https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=7067272},
+  abbr={SSRN},
+  bibtex_show={true}
+}
+
+@article{ahmed2024grasping,
+  title={An Integrated Approach to Robotic Object Grasping and Manipulation},
+  author={Owais Ahmed and M Huzaifa and M Areeb and Hamza Ali Khan},
+  abstract={Developing a system that can determine the precise position and orientation (6D pose) of objects and perform autonomous grasping not only enhances warehouse operations but also advances the field of robotics. This project represents an integration of advanced technologies, including computer vision, machine learning, and robotics. By using two monocular cameras to determine the 6D poses of objects and training a machine learning model to predict optimal grasping strategies, the goal is to create a flexible system capable of handling a wide range of objects.},
+  year={2024},
+  month={November},
+  eprint={2411.13205},
+  archivePrefix={arXiv},
+  primaryClass={cs.RO},
+  url={https://arxiv.org/abs/2411.13205},
+  html={https://arxiv.org/html/2411.13205v3},
+  pdf={https://arxiv.org/pdf/2411.13205},
+  preview={arxiv.jpg},
+  abbr={arXiv},
+  bibtex_show={true},
   selected={true}
 }

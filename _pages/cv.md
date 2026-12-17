@@ -4,7 +4,7 @@ permalink: /cv/
 title: CV
 nav: true
 nav_order: 8
-cv_pdf: assets/pdf/CV-Owais_Ahmed.pdf
+cv_pdf: Resume.pdf
 ---
 <div>
   <center>

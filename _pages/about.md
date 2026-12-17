@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: PhD Student @ <a href='https://www.kennesaw.edu/'>Kennesaw State University</a> & Graduate Research Assitant @ Aero Labs.
+subtitle: PhD Student @ <a href='https://www.kennesaw.edu/'>Kennesaw State University</a> & Graduate Research Assistant @ AERO Lab.
 
 profile:
   align: right
@@ -20,17 +20,17 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
 ---
 
-<p>I have been admitted to the PhD program in Interdisciplinary Engineering (Computer Science and Aerospace Engineering) at <b>Kennesaw State University</b> in Georgia, United States. Currently working as a Graduate Research Assitant at Aero Labs.</p>
+<p>I am a PhD student in Interdisciplinary Engineering (Computer Science and Aerospace Engineering) at <b>Kennesaw State University</b> in Georgia, United States, and a Graduate Research Assistant at the Aerospace Education and Research (AERO) Lab. My research applies computer vision and deep learning to Unmanned Aerial Systems (UAS), including thermal and RGB imaging for search and rescue, foreign object debris detection, and post-disaster damage assessment.</p>
 <p>I specialize in <strong>Computer Vision, Robotics, Software Development, and Large Language Models (LLMs)</strong>, with expertise in Python and JavaScript programming languages. My work focuses on developing intelligent systems integrating machine learning, object detection, and AI-driven automation across various applications.</p>
 
 <h3><strong>Research Interests</strong></h3>
 <p>My research interests encompass a wide range of topics within AI and Machine Learning, including:</p>
 <ul>
-    <li><b><strong>Computer Vision</strong></b></li>
+    <li><b><strong>Computer Vision &amp; Thermal Imaging</strong></b></li>
+    <li><b><strong>Unmanned Aerial Systems (UAS)</strong></b></li>
+    <li><b><strong>Robotics &amp; Multi-Robot Systems</strong></b></li>
+    <li><b><strong>Large Language Models (LLMs)</strong></b></li>
     <li><b><strong>Artificial Intelligence</strong></b></li>
-    <li><b><strong>Demand Forecasting</strong></b></li>
-    <li><b><strong>Natural Language Processing</strong></b></li>
-    <li><b><strong>Generative AI</strong></b></li>
 </ul>
 
 <div style="display: none;">
