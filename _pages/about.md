@@ -9,10 +9,10 @@ profile:
   image: prof_pic.jpeg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>📞 <a href="https://wa.me/14072623856" style="color: inherit; text-decoration: underline; underline">+1 (407) 262-3856</a> </p>
+    <p>📞 <a href="https://wa.me/14702623856" style="color: inherit; text-decoration: underline; underline">+1 (470) 262-3856</a> </p>
     <p>📧 <a href="mailto:oahmed7@students.kennesaw.edu" style="color: inherit; text-decoration: underline; underline">oahmed7@students.kennesaw.edu</a> </p>
     <p>📧 <a href="mailto:owaisahmed142002@gmail.com" style="color: inherit; text-decoration: underline; underline">owaisahmed142002@gmail.com</a> </p>    
-    <p>🌐 <a href="https://www.linkedin.com/in/owaisahmed142002/" style="color: inherit; text-decoration: underline; underline">linkedin.com/in/owaisahmed142002/</a> </p>
+    <p>🌐 <a href="https://www.linkedin.com/in/owais-ahmed-749911192/" style="color: inherit; text-decoration: underline; underline">linkedin.com/in/owais-ahmed-749911192/</a> </p>
     <p>🏠 Marietta, GA 30060, United States</p>
 
 news: true # includes a list of news items
