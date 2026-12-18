@@ -20,6 +20,12 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
 ---
 
+<div class="alert alert-info" role="alert" style="border-left: 5px solid var(--global-theme-color);">
+  <strong>Open to Summer 2027 internships (May&ndash;Aug).</strong> I'm looking for roles in applied ML, computer vision, robotics, or AI infrastructure. I'm on an F-1 visa and CPT eligible, so no sponsorship is required.
+  <a href="{{ '/assets/pdf/Resume.pdf' | relative_url }}" class="alert-link">Resume</a> &middot;
+  <a href="mailto:owaisahmed142002@gmail.com" class="alert-link">Email me</a>
+</div>
+
 <p>I am a PhD student in Interdisciplinary Engineering (Computer Science and Aerospace Engineering) at <b>Kennesaw State University</b> in Georgia, United States, and a Graduate Research Assistant at the Aerospace Education and Research (AERO) Lab. My research applies computer vision and deep learning to Unmanned Aerial Systems (UAS), including thermal and RGB imaging for search and rescue, foreign object debris detection, and post-disaster damage assessment.</p>
 <p>I specialize in <strong>Computer Vision, Robotics, Software Development, and Large Language Models (LLMs)</strong>, with expertise in Python and JavaScript programming languages. My work focuses on developing intelligent systems integrating machine learning, object detection, and AI-driven automation across various applications.</p>
 

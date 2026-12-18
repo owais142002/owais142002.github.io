@@ -30,6 +30,27 @@ nav_order: 2
 
 <div class="project0">
     <div class="image-container0">
+        {% include figure.liquid loading="eager" path="assets/img/joulea_logo.png"%}
+    </div>
+    <div class="project-details0">
+        <div class="heading">
+        <a href="https://www.joulea.com/"><h3>Joulea Inc.</h3></a>
+        <div class="dates-container">
+            <span class="timeline">May 2026 - Aug 2026</span>
+        </div>
+        </div>
+        <p>Position: <strong>Machine Learning Engineer (Summer Intern)</strong></p>
+        <p>Employment Type: <strong>Internship</strong></p>
+        <p>Location: <strong>Atlanta, Georgia, United States</strong></p>
+        <p><b>Responsibilities:</b></p>
+        <ul>
+            <li>Developed and implemented an MLOps pipeline and trained various computer vision models for detecting thermal anomalies and identifying potential issues in buildings using thermal &amp; RGB imagery.</li>
+        </ul>
+    </div>
+</div>
+
+<div class="project0">
+    <div class="image-container0">
         {% include figure.liquid loading="eager" path="assets/img/rehani.jpg"%}
     </div>
     <div class="project-details0">
